@@ -1,2 +1,2 @@
 - Windows
-- .NET Framework (version 4.x should work, though I'm not 100% sure how far back you can go before things start breaking)
+- .NET Framework (included in Windows - version 4.x should work, though I'm not 100% sure how far back you can go before things start breaking)
