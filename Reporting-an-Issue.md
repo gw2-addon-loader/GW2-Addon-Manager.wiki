@@ -1,5 +1,3 @@
-If something doesn't work, please open an issue **including at least the following:**
- - A description of the problem
- - What you were trying to do
- - The error message (if applicable)
- - An attached copy of your config.ini or config.yaml file.
+If something doesn't work, you can [open an issue](https://github.com/fmmmlee/GW2-Addon-Manager/issues); please use the **bug report** template - including the info requested there helps a lot.
+
+(This page had more of a purpose before the template existed - if there's anything you think should be included on this page, feel free to add or suggest it!)
