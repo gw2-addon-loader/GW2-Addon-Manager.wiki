@@ -15,4 +15,6 @@
 
 ### External Libraries
  - <a href="https://www.newtonsoft.com/json">JSON.Net</a> 
- - [Mvvm Light](http://www.mvvmlight.net/) 
+ - [Mvvm Light](http://www.mvvmlight.net/) (and MvvmLightLibs)
+ - [YamlDotNet](https://github.com/aaubry/YamlDotNet)
+ - [CommonServiceLocator](https://www.nuget.org/packages/CommonServiceLocator/)
