@@ -1,19 +1,22 @@
-Welcome to the wiki!
+# Welcome to the wiki!
+
+#### (The info here is current for version 1.0.0, which will be getting a full release imminently)
 
 The GW2 Unofficial Addon Manager is an application that seeks to simplify the process of installing various addons and plugins for [Guild Wars 2](https://www.guildwars2.com). Here, you'll find information about installation, configuration, and troubleshooting.
 
 ## Installation
 
-Make sure your system meets the Requirements.
+Make sure your system meets the [requirements](https://github.com/fmmmlee/GW2-Addon-Manager/wiki/Requirements).
+If you already have addons or plugins installed, [read this](https://github.com/fmmmlee/GW2-Addon-Manager/wiki/Previously-Installed-Addons).
 
-If you already have addons or plugins installed, read this.
-
-The program won't work while GW2 or the GW2 launcher is running, as it needs to access and modify files that are locked while the game is active.
-
+Steps:
 - Download the [latest release](https://github.com/fmmmlee/GW2-Addon-Manager/releases)
 - Extract the zip file to any location you like
-- Run "GW2 Addon Manager.exe" (see below for info about the first run)
-- Make sure that the game path is set correctly (the default is C:\Program Files\Guild Wars 2)
-- Select the addons you want to install and click the large UPDATE button on the lower right.
+- Run "GW2 Addon Manager.exe"
 
+## Configuration
+Note that the program won't work while GW2 or the GW2 launcher is running, as it needs to access and modify files that are locked while the game is active.
+- Make sure that the game path is set correctly (the default is C:\Program Files\Guild Wars 2)
+- Select the addons you want to install using the checkboxes and click the large UPDATE button on the lower right
+- The next time you launch GW2, the addons you selected should be active!
 
