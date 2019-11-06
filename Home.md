@@ -4,8 +4,8 @@ The GW2 Unofficial Addon Manager is an application that seeks to simplify the pr
 
 ## Installation
 
-Make sure your system meets the [requirements](https://github.com/fmmmlee/GW2-Addon-Manager/wiki/Requirements).
-If you already have addons or plugins installed, [read this](https://github.com/fmmmlee/GW2-Addon-Manager/wiki/Previously-Installed-Addons).
+Make sure your system meets the [[requirements|requirements]].
+If you already have addons or plugins installed, [[read this|Previously Installed Addons]].
 
 Steps:
 - Download the [latest stable release](https://github.com/fmmmlee/GW2-Addon-Manager/releases)
