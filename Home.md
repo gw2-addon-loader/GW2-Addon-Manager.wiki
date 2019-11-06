@@ -8,7 +8,7 @@ Make sure your system meets the [requirements](https://github.com/fmmmlee/GW2-Ad
 If you already have addons or plugins installed, [read this](https://github.com/fmmmlee/GW2-Addon-Manager/wiki/Previously-Installed-Addons).
 
 Steps:
-- Download the [latest release](https://github.com/fmmmlee/GW2-Addon-Manager/releases)
+- Download the [latest stable release](https://github.com/fmmmlee/GW2-Addon-Manager/releases)
 - Extract the zip file to any location you like
 - Run "GW2 Addon Manager.exe"
 
