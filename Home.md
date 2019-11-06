@@ -1,7 +1,5 @@
 # Welcome to the wiki!
 
-#### (The info here is current for version 1.0.0, which will be getting a full release imminently)
-
 The GW2 Unofficial Addon Manager is an application that seeks to simplify the process of installing various addons and plugins for [Guild Wars 2](https://www.guildwars2.com). Here, you'll find information about installation, configuration, and troubleshooting.
 
 ## Installation
