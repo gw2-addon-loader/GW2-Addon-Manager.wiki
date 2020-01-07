@@ -11,7 +11,7 @@
 - GW2Radial: [FriendlyFire](https://github.com/Friendly0Fire) and [Megai2](https://github.com/megai2)
 - d912pxy: [Megai2](https://github.com/megai2)
 - Arc BlishHUD Integration: [Greaka](https://github.com/greaka)
-- ArcDPS Mechanics Plugin: [MarsEdge](https://martionlabs.com/)
+- ArcDPS Mechanics and Boon Table Plugins: [MarsEdge](https://martionlabs.com/)
 
 ### External Libraries
  - <a href="https://www.newtonsoft.com/json">JSON.Net</a> 
