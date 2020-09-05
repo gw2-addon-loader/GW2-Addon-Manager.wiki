@@ -12,6 +12,8 @@ Steps:
 - Extract the zip file to any location you like
 - Run "GW2 Addon Manager.exe"
 
+It's also a good idea to update your Microsoft Visual C++, since some addons rely on it and will crash if it's not available. https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
+
 Note that this manager obviates the need to use any other installation process for the addons you install, and attempting to use another installer or manually editing files may break the plugin configuration.
 
 ## Configuration
