@@ -17,7 +17,7 @@ It's also a good idea to update your Microsoft Visual C++, since some addons rel
 Note that this manager obviates the need to use any other installation process for the addons you install, and attempting to use another installer or manually editing files may break the plugin configuration. Addons are stored in `[Game Folder]/addons`.
 
 ## [[Troubleshooting|Troubleshooting]]
-The link above has info about common issues people may encounter.
+The link above has info about common issues users may encounter and how to fix them or file a bug report.
 
 ## Configuration
 Note that the program won't work while GW2 or the GW2 launcher is running, as it needs to access and modify files that are locked while the game is active.
