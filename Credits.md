@@ -1,3 +1,7 @@
+### Development
+- [@gw2-addon-loader](https://github.com/gw2-addon-loader) and members of the GW2 Development Community
+- [@fmmmlee](https://github.com/fmmmlee/) - project author and owner until September 8. 2021
+
 ### General Credits
 1. Thanks to everyone who uses this program for providing good feedback and putting up with the bumps in the road!
 2. Shoutout to the [GW2 Development Discord](https://discord.gg/fY9KADf) for being very welcoming and helpful --- definitely couldn't have done this without you guys.
